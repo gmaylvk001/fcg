@@ -154,6 +154,7 @@ h1, h2 { letter-spacing: -.8px; }
 .consent input { accent-color: var(--gold); }
 .enquiry-form .btn-dark { width: 100%; background: var(--ink); color: #fff; }
 .success-message { background: #edf5e9; color: #376139; padding: 9px; font-size: 10px; }
+.validation-message { background: #fff0ef; color: #9c302a; padding: 9px; font-size: 10px; }
 .optional { display: none; }
 
 .landing-hero { background: linear-gradient(90deg, #032e28f2, #064f43ab), url("https://images.unsplash.com/photo-1611652022419-a9419f74343d?auto=format&fit=crop&w=1800&q=85") center/cover; color: #fff; padding: 70px 0; }

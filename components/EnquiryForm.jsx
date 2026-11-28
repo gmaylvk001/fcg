@@ -6,12 +6,21 @@ export default function EnquiryForm({ compact = false }) {
   const [submitted, setSubmitted] = useState(false);
   const [submitting, setSubmitting] = useState(false);
   const [error, setError] = useState("");
+  const [validationError, setValidationError] = useState("");
 
   async function handleSubmit(event) {
     event.preventDefault();
     const form = event.currentTarget;
     setSubmitted(false);
     setError("");
+
+    if (!form.checkValidity()) {
+      setValidationError("Please complete all required fields and check that your details are valid.");
+      form.querySelector(":invalid")?.focus();
+      return;
+    }
+
+    setValidationError("");
     setSubmitting(true);
 
     const formData = new FormData(form);
@@ -45,7 +54,7 @@ export default function EnquiryForm({ compact = false }) {
   }
 
   return (
-    <form className={`enquiry-form ${compact ? "compact-form" : ""}`} onSubmit={handleSubmit}>
+    <form className={`enquiry-form ${compact ? "compact-form" : ""}`} onSubmit={handleSubmit} noValidate>
       {submitted && <div className="success-message" role="status">Thank you! Your enquiry has been received.</div>}
       {error && <div className="success-message" role="alert">{error}</div>}
       <label>Your name<input name="name" type="text" placeholder="Enter your name" required /></label>
@@ -58,6 +67,7 @@ export default function EnquiryForm({ compact = false }) {
       </label>
       <label className="consent"><input name="consent" type="checkbox" required /> I agree to be contacted regarding this enquiry.</label>
       <button className="btn btn-dark" type="submit" disabled={submitting}>{submitting ? "Submitting..." : "Submit enquiry"} <span>→</span></button>
+      {validationError && <div className="validation-message" role="alert">{validationError}</div>}
     </form>
   );
 }
