@@ -1,0 +1,47 @@
+[
+  {
+    "id": "0acb9aa2-2416-418e-a618-15c177e0c986",
+    "name": "Eeswaran M",
+    "phone": "9600765378",
+    "email": "",
+    "interest": "Gold valuation",
+    "consent": true,
+    "createdAt": "2026-11-20T07:51:12.886Z"
+  },
+  {
+    "id": "c4345b8b-bf16-4a75-86c0-c3f3a841ddc6",
+    "name": "Eeswaran M",
+    "phone": "9600765378",
+    "email": "",
+    "interest": "Sell old gold",
+    "consent": true,
+    "createdAt": "2026-11-20T07:51:18.654Z"
+  },
+  {
+    "id": "f1c417e7-868f-4ac7-8340-b41be7603d48",
+    "name": "Muneeswaran M Mu",
+    "phone": "9600765378",
+    "email": "muneeswaranit@gmail.com",
+    "interest": "Sell old gold",
+    "consent": true,
+    "createdAt": "2026-11-20T07:51:47.447Z"
+  },
+  {
+    "id": "30e1f21b-ec56-4ca9-88e8-5950b9bf6826",
+    "name": "Muneeswaran",
+    "phone": "9600765378",
+    "email": "muneeswaranit@gmail.com",
+    "interest": "Gold valuation",
+    "consent": true,
+    "createdAt": "2026-11-20T07:53:30.423Z"
+  },
+  {
+    "id": "e609425d-858f-45e1-8692-574ce1ad289a",
+    "name": "test",
+    "phone": "9876543210",
+    "email": "",
+    "interest": "Gold valuation",
+    "consent": true,
+    "createdAt": "2026-11-27T10:50:33.605Z"
+  }
+]
