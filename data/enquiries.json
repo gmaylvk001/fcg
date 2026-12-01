@@ -43,5 +43,14 @@
     "interest": "Gold valuation",
     "consent": true,
     "createdAt": "2026-11-27T10:50:33.605Z"
+  },
+  {
+    "id": "9d080a82-90a0-417c-bd22-7210a30b63a9",
+    "name": "Muneeswaran M Mu",
+    "phone": "9600765378",
+    "email": "",
+    "interest": "Gold valuation",
+    "consent": true,
+    "createdAt": "2026-11-28T07:45:11.355Z"
   }
 ]

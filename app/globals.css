@@ -1,16 +1,16 @@
 @import url("https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&display=swap");
 
 :root {
-  --ink: #1d1b17;
-  --muted: #706b62;
-  --gold: #ffd84d;
-  --gold-light: #ffe58a;
-  --cream: #f7f4ed;
-  --warm: #eee8dc;
-  --line: #ded7c8;
-  --dark: #1e1714;
-  --red: #064f43;
-  --red-dark: #03372f;
+  --ink: #18362f;
+  --muted: #68756f;
+  --gold: #c6a45a;
+  --gold-light: #dec58a;
+  --cream: #f8f5ed;
+  --warm: #eee9dc;
+  --line: #ddd7c8;
+  --dark: #12352d;
+  --red: #1d4d40;
+  --red-dark: #12352d;
 }
 
 * { box-sizing: border-box; }
@@ -352,6 +352,52 @@ body:has(.admin-login-page) .floating-footer { display: none; }
 .admin-login-form .admin-primary-button:disabled { cursor: not-allowed; opacity: .55; }
 .admin-login-back { display: inline-block; margin-top: 24px; color: #537266; font-size: 12px; }
 
+/* Refined ivory-and-green brand palette */
+body { background: #fffef9; }
+.site-header { background: rgba(255,254,249,.98); }
+.header-top, .header-top-inner { background: var(--red-dark); }
+.desktop-nav { color: #3f4a45; }
+.nav-sell { background: var(--red); border-color: var(--red); }
+
+.hero { background: linear-gradient(135deg, #12352d 0%, #1d4d40 68%, #102e27 100%); }
+.hero-form { background: #fffdf7; border-top-color: var(--gold); }
+.btn-gold { background: var(--gold); color: #18362f; }
+.btn-gold:hover { background: #d3b873; }
+
+.quick-links { background: var(--cream); border-color: #e3dccb; }
+.quick-grid a { border-color: #e3dccb; }
+.quick-icon { background: #fffdf7; border-color: #c9b98d; color: var(--red); }
+.process-card { border-color: #ddd4bd; }
+.process-card:before { background: var(--gold); box-shadow: 0 0 0 5px #fffef9; }
+
+.rate-section { background: var(--red-dark); }
+.rate-card a { background: var(--gold); color: var(--ink); }
+.advantage-section, .branch-section, .faq-section, .transparent-section { background: var(--cream); }
+.service-cards article, .step-card { background: #fffdf7; }
+
+.referral-section { background: linear-gradient(115deg, #102e27 0%, #1d4d40 58%, #12352d 100%); }
+.service-intro h2 em, .faq-layout h2 em, .transparent-copy h2 em { color: #9a7a3e; }
+.testimonial-grid article:before { color: #d8c999; }
+.stars { color: #b08a45; }
+
+.certification-section { background: #fffef9; }
+.certification-grid, .certification-grid div { border-color: #e4dfd1; }
+.certification-grid strong { color: var(--red); }
+.transparent-copy li:before { background: var(--red); }
+.text-link { color: var(--red); }
+
+.section-dark { background: var(--red-dark); }
+.final-cta { background: var(--red); }
+.site-footer { background: #102e27; }
+.footer-grid h4 { color: var(--gold-light); }
+.footer-bottom { border-color: #31584d; }
+
+.floating-footer { border-color: #102e27; background: #102e27; box-shadow: 0 12px 35px rgba(16,46,39,.28); }
+.floating-dark { background: #12352d; color: var(--gold); }
+.floating-brown { background: #1d4d40; color: var(--gold); }
+.floating-sell { background: #2a6252; }
+.floating-call { background: var(--gold); color: #102e27; }
+
 @media (max-width: 900px) {
   .site-header { height: auto; }
   .nav-wrap { height: auto; min-height: 82px; }
@@ -401,7 +447,7 @@ body:has(.admin-login-page) .floating-footer { display: none; }
   .brand-mark { width: 32px; height: 32px; }
   .nav-actions { margin-left: auto; }
   .nav-call { display: none; }
-  .menu-toggle { display: inline-flex; align-items: center; gap: 9px; margin-left: auto; padding: 8px 14px; border: 2px solid #9a3e12; border-radius: 999px; background: #29251f; box-shadow: inset 0 0 0 1px var(--gold); color: #fff; font: 600 13px "DM Sans"; cursor: pointer; }
+  .menu-toggle { display: inline-flex; align-items: center; gap: 9px; margin-left: auto; padding: 8px 14px; border: 2px solid var(--gold); border-radius: 999px; background: var(--red-dark); box-shadow: inset 0 0 0 1px var(--gold); color: #fff; font: 600 13px "DM Sans"; cursor: pointer; }
   .menu-toggle:focus-visible { outline: 2px solid var(--gold); outline-offset: 3px; }
   .menu-toggle-icon { display: grid; gap: 4px; width: 18px; }
   .menu-toggle-icon span { display: block; width: 100%; height: 2px; background: currentColor; transition: transform .2s ease, opacity .2s ease; }

@@ -24,7 +24,7 @@ export default function HeroBanner({ children }) {
       {banners.map((image, index) => (
         <div
           className={`hero-slide ${index === active ? "active" : ""}`}
-          style={{ backgroundImage: `linear-gradient(90deg, rgba(29,27,23,.94) 0%, rgba(29,27,23,.72) 55%, rgba(29,27,23,.25) 100%), url("${image}")` }}
+          style={{ backgroundImage: `linear-gradient(90deg, rgba(16,46,39,.96) 0%, rgba(29,77,64,.84) 55%, rgba(16,46,39,.38) 100%), url("${image}")` }}
           key={image}
           aria-hidden={index !== active}
         />
